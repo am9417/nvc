@@ -3,7 +3,7 @@
 # Called by "nvc --install quartus".
 #
 
-. $(dirname $BASH_SOURCE)/functions.sh
+. "$(dirname "$BASH_SOURCE")/functions.sh"
 
 GLOBAL_OPTS="-M 128m"
 A_OPTS="--relaxed"

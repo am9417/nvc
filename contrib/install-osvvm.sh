@@ -3,7 +3,7 @@
 # Called by "nvc --install osvvm".
 #
 
-. $(dirname $BASH_SOURCE)/functions.sh
+. "$(dirname "$BASH_SOURCE")/functions.sh"
 
 if ! command -v tclsh &>/dev/null; then
   echo "Error: missing tclsh command from TCL package"

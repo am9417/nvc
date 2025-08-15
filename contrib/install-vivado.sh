@@ -3,7 +3,7 @@
 # Called by "nvc --install vivado".
 #
 
-. $(dirname $BASH_SOURCE)/functions.sh
+. "$(dirname "$BASH_SOURCE")/functions.sh"
 
 if [ -z "$XILINX_VIVADO" ]; then
   cat >&2 <<EOF

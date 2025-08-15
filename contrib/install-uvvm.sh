@@ -5,7 +5,7 @@
 # Arguments:
 #  $1 = UVVM repository tag (optional) e.g. v2022.05.25
 
-. $(dirname $BASH_SOURCE)/functions.sh
+. "$(dirname "$BASH_SOURCE")/functions.sh"
 
 if [ -z "$1" ]; then
   branch="2025.04.18"

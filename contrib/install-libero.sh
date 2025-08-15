@@ -3,7 +3,7 @@
 # Called by "nvc --install libero".
 #
 
-. $(dirname $BASH_SOURCE)/functions.sh
+. "$(dirname "$BASH_SOURCE")/functions.sh"
 
 if [ -z "$LIBERO" ]; then
   cat >&2 <<EOF

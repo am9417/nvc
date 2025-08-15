@@ -3,7 +3,7 @@
 # Called by "nvc --install ise".
 #
 
-. $(dirname $BASH_SOURCE)/functions.sh
+. "$(dirname "$BASH_SOURCE")/functions.sh"
 
 if [ -z "$ICECUBE2" ]; then
   cat >&2 <<EOF
